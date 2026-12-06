@@ -2907,6 +2907,11 @@
         "name": "uprn",
         "type": "string",
         "required": true
+      },
+      {
+        "name": "garden_waste",
+        "type": "string",
+        "required": true
       }
     ]
   },
