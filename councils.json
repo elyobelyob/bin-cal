@@ -3377,7 +3377,7 @@
         "required": true
       }
     ],
-    "hint": "<p>An easy way to discover your Unique Property Reference Number (UPRN) is by going to <a href=\"https://www.findmyaddress.co.uk/\" target=\"_blank\" rel=\"noopener\">https://www.findmyaddress.co.uk/</a> and entering in your address details.</p>"
+    "hint": "<p>You can find your Unique Property Reference Number (UPRN) by visiting the <a href=\"https://www.northyorks.gov.uk/bin-calendar/lookup\" target=\"_blank\" rel=\"noopener\">North Yorkshire Council bin calendar</a> website, selecting the Hambleton area and entering your address details. You should now see your collection dates. Your UPRN will be in the URL of the page. For example, if the URL is <code>https://www.northyorks.gov.uk/bin-calendar/Hambleton/results/100050360667</code>, then your UPRN is <code>100050360667</code>. If your UPRN starts with a zero, both the zero-padded and unpadded forms are accepted.</p>\n<p>An other way to discover your Unique Property Reference Number (UPRN) is by going to <a href=\"https://www.findmyaddress.co.uk/\" target=\"_blank\" rel=\"noopener\">https://www.findmyaddress.co.uk/</a> and entering in your address details.</p>"
   },
   {
     "id": "northyorks_harrogate_gov_uk",
@@ -3386,11 +3386,11 @@
     "args": [
       {
         "name": "uprn",
-        "type": "String | Integer",
+        "type": "string",
         "required": true
       }
     ],
-    "hint": "<p>An easy way to discover your Unique Property Reference Number (UPRN) is by going to <a href=\"https://www.findmyaddress.co.uk/\" target=\"_blank\" rel=\"noopener\">https://www.findmyaddress.co.uk/</a> and entering in your address details.</p>"
+    "hint": "<p>You can find your Unique Property Reference Number (UPRN) by visiting the <a href=\"https://www.northyorks.gov.uk/bin-calendar/lookup\" target=\"_blank\" rel=\"noopener\">North Yorkshire Council bin calendar</a> website, selecting the Harrogate area and entering your address details. You should now see your collection dates. Your UPRN will be in the URL of the page. For example, if the URL is <code>https://www.northyorks.gov.uk/bin-calendar/Harrogate/results/100050389710</code>, then your UPRN is <code>100050389710</code>.</p>\n<p>An other way to discover your Unique Property Reference Number (UPRN) is by going to <a href=\"https://www.findmyaddress.co.uk/\" target=\"_blank\" rel=\"noopener\">https://www.findmyaddress.co.uk/</a> and entering in your address details.</p>"
   },
   {
     "id": "richmondshire_gov_uk",
@@ -4044,12 +4044,22 @@
     "title": "Shropshire Council",
     "args": [
       {
+        "name": "postcode",
+        "type": "String",
+        "required": true
+      },
+      {
+        "name": "address",
+        "type": "String",
+        "required": false
+      },
+      {
         "name": "uprn",
         "type": "String | Integer",
-        "required": true
+        "required": false
       }
     ],
-    "hint": "<p>An easy way to discover your Unique Property Reference Number (UPRN) is by going to <a href=\"https://www.findmyaddress.co.uk/\" target=\"_blank\" rel=\"noopener\">https://www.findmyaddress.co.uk/</a> and entering in your address details.</p>"
+    "hint": "<p>Enter your postcode at <a href=\"https://bins.shropshire.gov.uk/recycling-rubbish/property-search\" target=\"_blank\" rel=\"noopener\">https://bins.shropshire.gov.uk/recycling-rubbish/property-search</a> and use part of your address exactly as listed. If the address is ambiguous, an error lists the matching addresses.</p>\n<p>Note: the council's website no longer accepts a UPRN on its own, so <code>uprn</code> alone no longer works; <code>postcode</code> is now required.</p>"
   },
   {
     "id": "slough_gov_uk",
